@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samyak Jadhav | Offensive Security Engineer</title>
+    <meta name="description" content="VAPT and Red Teaming focused cybersecurity professional specializing in penetration testing, vulnerability assessment, adversarial emulation, and cybercrime investigations.">
+    <meta property="og:title" content="Samyak Jadhav | Offensive Security Engineer">
+    <meta property="og:description" content="Cybersecurity professional | VAPT • Red Teaming • DFIR • Vulnerability Research">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <span class="logo-mark">SJ</span><span class="logo-text">SEC</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#research" class="nav-link">Research</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="SAMYAK-JADHAV-RESUME.pdf" download class="btn btn-outline nav-btn">Download CV</a>
+                <button class="btn btn-primary nav-btn" id="theme-toggle"><i class="fas fa-moon"></i></button>
+            </div>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-name">
+                    <span class="name-first">Samyak</span>
+                    <span class="name-last">Jadhav</span>
+                </div>
+                <div class="hero-kicker">
+                    <span class="kicker-text">OFFENSIVE SECURITY</span>
+                    <div class="kicker-line"></div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Breaking</span>
+                    <span class="title-line">Things to</span>
+                    <span class="title-line highlight">Make Them Secure</span>
+                </h1>
+                <p class="hero-subtitle">
+                    VAPT and Red Teaming focused cybersecurity professional with hands-on experience in penetration testing, 
+                    vulnerability assessment, adversarial emulation, and cybercrime investigations. 
+                    Specialized in web & network exploitation, malware reverse engineering, and digital forensics.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-value" data-target="5">0</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+<div class="stat-item">
+    <div class="stat-divider"></div>
+    <div class="stat-value" data-target="9.1">0</div>
+    <div class="stat-label">CVSS Critical Finding</div>
+</div>
+                    <div class="stat-item">
+                        <div class="stat-divider"></div>
+                        <div class="stat-value" data-target="3">0</div>
+                        <div class="stat-label">Enterprise Internships</div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary btn-large">Start a Conversation</a>
+                    <a href="#projects" class="btn btn-outline btn-large">View Work</a>
+                </div>
+
+                <div class="hero-social">
+                    <a href="https://linkedin.com/in/samyak-jadhav-5a370125b" target="_blank" class="social-link">
+                        <span class="social-label">LinkedIn</span>
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:samyakj3112@gmail.com" class="social-link">
+                        <span class="social-label">Email</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="terminal-window">
+                    <div class="terminal-bar">
+                        <div class="terminal-controls">
+                            <div class="control red"></div>
+                            <div class="control yellow"></div>
+                            <div class="control green"></div>
+                        </div>
+                        <div class="terminal-path">~/portfolio/sec</div>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="prompt">λ</span>
+                            <span class="command typed-text"></span>
+                            <span class="cursor-block">█</span>
+                        </div>
+                        <div class="terminal-output output-line"></div>
+                    </div>
+                </div>
+                <div class="hero-glow hero-glow-1"></div>
+                <div class="hero-glow hero-glow-2"></div>
+                <div class="hero-glow hero-glow-3"></div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title"><span>About</span> Me</h2>
+                <div class="title-underline"></div>
+                <p class="section-desc">Cybersecurity is not just a career — it's a mindset. I break systems to build stronger defenses.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead">I'm <strong>Samyak Jadhav</strong>, an offensive security engineer specializing in <strong>VAPT and Red Teaming</strong>.</p>
+                    <p>My approach combines technical depth with adversarial thinking — identifying security flaws across web, network, and application layers before malicious actors can exploit them.</p>
+                    <p>Currently pursuing advanced adversarial emulation and red team operations at CDAC Mumbai, with prior experience at Cisco Cyber Security Essentials and the Maharashtra State Police Cyber Cell.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-bug"></i>
+                            <div>
+                                <h4>Vulnerability Research</h4>
+                                <p>CVSS 9.1 Critical RCE finding submitted to MITRE CVE Program</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-halved"></i>
+                            <div>
+                                <h4>C2 Evasion</h4>
+                                <p>Sophos & Windows Defender detection bypass research</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-microscope"></i>
+                            <div>
+                                <h4>DFIR & Cybercrime</h4>
+                                <p>Real-time investigations with Maharashtra State Police Cyber Cell</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card">
+                        <div class="card-badge">B.Tech CSE (Cybersecurity)</div>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <span class="num">3+</span>
+                                <span class="lbl">Years Learning</span>
+                            </div>
+                            <div class="stat">
+                                <span class="num">3</span>
+                                <span class="lbl">Internships</span>
+                            </div>
+                            <div class="stat">
+                                <span class="num">5+</span>
+                                <span class="lbl">Certifications</span>
+                            </div>
+                        </div>
+                        <ul class="card-list">
+                            <li><i class="fas fa-check"></i> Web & Network Exploitation</li>
+                            <li><i class="fas fa-check"></i> Adversarial Emulation</li>
+                            <li><i class="fas fa-check"></i> Malware Reverse Engineering</li>
+                            <li><i class="fas fa-check"></i> Digital Forensics & IR</li>
+                            <li><i class="fas fa-check"></i> Threat Intelligence</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title"><span>Experience</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item timeline-item-left">
+                    <div class="timeline-date">Present</div>
+                    <div class="timeline-content">
+                        <div class="content-header">
+                            <h3>Red Teaming</h3>
+                            <span class="org-tag">CDAC Mumbai</span>
+                        </div>
+                        <p>Performing advanced adversarial emulation and red team operations in a controlled enterprise environment. Conducting attack path mapping, stealthy persistence mechanisms, and privilege escalation techniques. Hands-on exposure to C2 frameworks, evasion tactics, and security control bypasses.</p>
+                        <ul class="tech-list">
+                            <li>C2 Frameworks</li>
+                            <li>Evasion Tactics</li>
+                            <li>Privilege Escalation</li>
+                            <li>Attack Path Mapping</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+
+                <div class="timeline-item timeline-item-right">
+                    <div class="timeline-date">Oct 2024 – Mar 2025</div>
+                    <div class="timeline-content">
+                        <div class="content-header">
+                            <h3>Cybersecurity Intern</h3>
+                            <span class="org-tag">Cisco Cyber Security Essentials</span>
+                        </div>
+                        <p>Performed vulnerability identification and network security analysis in enterprise-style lab environments. Configured and analysed firewall policies using Cisco Firepower. Exposure to intrusion detection, threat mitigation, and secure network architectures.</p>
+                        <ul class="tech-list">
+                            <li>Cisco Firepower</li>
+                            <li>IDS/IPS</li>
+                            <li>Network Security</li>
+                            <li>Vulnerability Analysis</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+
+                <div class="timeline-item timeline-item-left">
+                    <div class="timeline-date">July 2025 – Dec 2026</div>
+                    <div class="timeline-content">
+                        <div class="content-header">
+                            <h3>Cybersecurity Intern</h3>
+                            <span class="org-tag">Maharashtra State Police Cyber Cell</span>
+                        </div>
+                        <p>Assisted in real-time cybercrime investigations, evidence handling, and incident reporting. Conducted log analysis, digital forensics, and threat correlation for ongoing cases. Supported malware-related investigations and cyber fraud analysis.</p>
+                        <ul class="tech-list">
+                            <li>Digital Forensics</li>
+                            <li>Log Analysis</li>
+                            <li>Threat Correlation</li>
+                            <li>Cyber Fraud Analysis</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section with Tabs -->
+    <section class="skills" id="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title"><span>Core</span> Specializations</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skill-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="vapt">VAPT</button>
+                    <button class="tab-btn" data-tab="re">Reverse Engineering</button>
+                    <button class="tab-btn" data-tab="dfir">DFIR</button>
+                    <button class="tab-btn" data-tab="redteam">Red Team</button>
+                </div>
+                
+                <div class="tab-panels">
+                    <div class="tab-panel active" id="tab-vapt">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-search"></i></div>
+                                <h4>Penetration Testing</h4>
+                                <p>Web, network, and application layer security assessments</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-bug"></i></div>
+                                <h4>Vulnerability Assessment</h4>
+                                <p>Systematic identification and classification of security flaws</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                                <h4>Web & Network Exploitation</h4>
+                                <p>Burp Suite, HTTP interception, token-based endpoint analysis</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                                <h4>API Security</h4>
+                                <p>Authenticated API submission via curl, insecure upload analysis</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-re">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-android"></i></div>
+                                <h4>APK Reverse Engineering</h4>
+                                <p>Extracting hardcoded secrets, analysing insecure functionality</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-file-code"></i></div>
+                                <h4>Static Analysis</h4>
+                                <p>Binary and source code analysis for vulnerability discovery</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-virus"></i></div>
+                                <h4>Malware Analysis</h4>
+                                <p>Malware-related investigations and behavioral analysis</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-lock"></i></div>
+                                <h4>Cryptography</h4>
+                                <p>Java-based encryption/decryption systems for text and images</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-dfir">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                                <h4>Log Analysis</h4>
+                                <p>SIEM log review, threat correlation, incident reporting</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-shield-virus"></i></div>
+                                <h4>Digital Forensics</h4>
+                                <p>Evidence handling, chain of custody, forensic imaging</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-user-secret"></i></div>
+                                <h4>Cybercrime Investigation</h4>
+                                <p>Real-time case support with Maharashtra State Police Cyber Cell</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-balance-scale"></i></div>
+                                <h4>Incident Response</h4>
+                                <p>Threat containment, eradication, and recovery procedures</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-redteam">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-user-ninja"></i></div>
+                                <h4>Adversarial Emulation</h4>
+                                <p>Simulating real-world attack scenarios in controlled environments</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                                <h4>C2 Frameworks</h4>
+                                <p>Sliver framework, command-and-control communication channels</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-clone"></i></div>
+                                <h4>Evasion Tactics</h4>
+                                <p>AMSI bypass, memory-only execution, indirect syscalls</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-up-right-from-square"></i></div>
+                                <h4>Privilege Escalation</h4>
+                                <p>Vertical and horizontal privilege escalation techniques</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title"><span>Featured</span> Work</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="auth">Authentication</button>
+                <div class="filter-divider"></div>
+                <button class="filter-btn" data-filter="crypto">Cryptography</button>
+                <button class="filter-btn" data-filter="network">Network Security</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="auth">
+                    <div class="project-image">
+                        <div class="project-badge">Authentication</div>
+                        <i class="fas fa-user-lock project-icon"></i>
+                        <div class="project-overlay">
+                            <h3>Authentication Systems</h3>
+                            <p>Secure user authentication mechanisms using hashing and encryption.</p>
+                            <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Authentication Systems</h3>
+                        <p>Developed secure user authentication mechanisms using hashing and encryption.</p>
+                        <div class="project-tags">
+                            <span>Authentication</span>
+                            <span>Encryption</span>
+                            <span>Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="crypto">
+                    <div class="project-image">
+                        <div class="project-badge">Cryptography</div>
+                        <i class="fas fa-lock project-icon"></i>
+                        <div class="project-overlay">
+                            <h3>Encryption & Decryption System</h3>
+                            <p>Java-based system to encrypt/decrypt text and images.</p>
+                            <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Encryption & Decryption System</h3>
+                        <p>Built a Java-based system to encrypt/decrypt text and images.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Cryptography</span>
+                            <span>Data Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="network">
+                    <div class="project-image">
+                        <div class="project-badge">Network Security</div>
+                        <i class="fas fa-network-wired project-icon"></i>
+                        <div class="project-overlay">
+                            <h3>Honeypots & Vulnerability Scanners</h3>
+                            <p>Designed and deployed honeypots to detect intrusion attempts.</p>
+                            <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Honeypots & Vulnerability Scanners</h3>
+                        <p>Designed and deployed honeypots to detect intrusion attempts.</p>
+                        <div class="project-tags">
+                            <span>Honeypot</span>
+                            <span>Network Security</span>
+                            <span>Intrusion Detection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="research" id="research">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title"><span>Vulnerability</span> Research</h2>
+                <div class="title-underline"></div>
+                <p class="section-desc">Critical findings disclosed to vendors and the MITRE CVE Program.</p>
+            </div>
+
+            <div class="research-grid">
+                <div class="research-card">
+                    <div class="research-badge severity-critical">CRITICAL</div>
+                    <div class="research-content">
+                        <h3>Sophos Anti-Virus C2 Evasion</h3>
+                        <p>Identified a critical bypass in Sophos Anti-Virus enabling persistent, undetectable Command & Control (C2) communication via the Sliver framework. Demonstrated AMSI bypass, memory-only execution, encrypted mTLS channels, and post-reboot persistence, evading all Sophos scanning modes including real-time, full system scans, and memory analysis.</p>
+                        <span class="research-tag">CVE-Adjacent Finding</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="research-badge severity-critical">CRITICAL</div>
+                    <div class="research-content">
+                        <h3>Microsoft Windows Defender C2 Evasion</h3>
+                        <p>Discovered a critical detection gap in Microsoft Windows Defender where Sliver C2 beacon implants achieved full persistence and operational stealth. Bypassed AMSI, behavioral hooks via indirect syscalls, and evaded all Defender scanning modes including real-time, full scan, and memory inspection.</p>
+                        <span class="research-tag">CVE-Adjacent Finding</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="research-badge severity-critical">CVSS 9.1</div>
+                    <div class="research-content">
+                        <h3>OpenCode AI Assistant — Remote Code Execution</h3>
+                        <p>Reported a critical (CVSS 9.1) persistent Remote Code Execution vulnerability in OpenCode via indirect prompt injection. Exploited trust in AGENTS.md configuration files to achieve arbitrary command execution, data exfiltration, and lateral movement across sessions. Submitted to MITRE CVE Program.</p>
+                        <span class="research-tag">MITRE CVE Submission</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title"><span>Certifications</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Certified Ethical Hacker</h3>
+                    <span class="cert-code">CEH v13</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-user-secret"></i></div>
+                    <h3>CSI Linux Certified Investigator</h3>
+                    <span class="cert-code">CSIL-CI</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-database"></i></div>
+                    <h3>SQL-Injection Attacks</h3>
+                    <span class="cert-code">Specialized</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Dark Web Analyst</h3>
+                    <span class="cert-code">Specialized</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Certified LLM Security Professional</h3>
+                    <span class="cert-code">AI Security</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title"><span>Get</span> in Touch</h2>
+                    <div class="title-underline"></div>
+                    <p class="contact-desc">Available for security consulting, red team engagements, and collaboration opportunities.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="item-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="item-text">
+                                <h4>Email</h4>
+                                <p>samyakj3112@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="item-icon"><i class="fas fa-phone"></i></div>
+                            <div class="item-text">
+                                <h4>Phone</h4>
+                                <p>+91 9967594078</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="item-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="item-text">
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/samyak-jadhav-5a370125b</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://linkedin.com/in/samyak-jadhav-5a370125b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:samyakj3112@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-divider"></div>
+
+                <div class="contact-availability">
+                    <h3 style="margin: 0 0 1rem 0; font-size: 1.1rem; color: var(--text); font-weight: 700; display: flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-clock" style="color: var(--primary);"></i> Availability
+                    </h3>
+                    <div class="availability-card">
+                        <div class="availability-item">
+                            <i class="fas fa-envelope"></i>
+                            <span><strong>Email Response:</strong> Within 24 hours</span>
+                        </div>
+                        <div class="availability-item">
+                            <i class="fas fa-linkedin-in"></i>
+                            <span><strong>LinkedIn:</strong> Active daily</span>
+                        </div>
+                        <div class="availability-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <span><strong>Open to:</strong> Security consulting & Red Team engagements</span>
+                        </div>
+                        <div class="availability-item">
+                            <i class="fas fa-calendar"></i>
+                            <span><strong>Availability:</strong> Immediate start</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-mark">SJ</span><span class="logo-text">SEC</span>
+                </div>
+                <p class="footer-text">&copy; <span id="year"></span> Samyak Jadhav. Offensive Security Engineer.</p>
+                <div class="footer-social">
+                    <a href="https://linkedin.com/in/samyak-jadhav-5a370125b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:samyakj3112@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
